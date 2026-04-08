@@ -285,7 +285,7 @@ public class Main {
     }
 
     public static void undoLastTransaction() {
-        // here undo removes only from stack history
+        // here undo removes only from stack history .
         if (transactionHistory.isEmpty()) {
             System.out.println("No transaction to undo.");
         } else {
